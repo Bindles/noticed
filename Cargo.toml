@@ -1,0 +1,13 @@
+[package]
+name = "noticed"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Notification pipeline shaped like the noticed gem: recipients, params, channels, read state and grouping."
+repository = "https://github.com/Bindles/noticed"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/noticed"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
