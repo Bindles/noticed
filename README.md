@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 noticed = { git = "https://github.com/Bindles/noticed" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
